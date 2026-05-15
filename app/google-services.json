@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031584343892",
+    "project_id": "lifeline-app-3922c",
+    "storage_bucket": "lifeline-app-3922c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031584343892:android:a324c16a94d5f94fa08ac1",
+        "android_client_info": {
+          "package_name": "com.example.bloodbankbd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSvPOYxE4lTIqxQXjyMDi83tS8CA9LZUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

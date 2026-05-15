@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">LifeLine</string>
+    <string name="title_activity_main">LifeLine</string>
+    <string name="interstitial_ad_unit_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="interstitial_ad_sample">Interstitial Ad Sample</string>
+    <string name="start_level">Start Level</string>
+    <string name="next_level">Next Level</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Common Strings -->
+    <string name="app_tagline">CONNECTING LIFE SAVERS</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="join_community">Join Our Community</string>
+    <string name="become_life_saver">Become a Life Saver</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="join_now">JOIN NOW</string>
+    <string name="logout">LOGOUT</string>
+    <string name="edit_profile">EDIT PROFILE</string>
+    <string name="save_changes">SAVE CHANGES</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Donor Related -->
+    <string name="verified_donors">Verified Donors</string>
+    <string name="connect_with_heroes">CONNECT WITH HEROES</string>
+    <string name="ready_to_donate">READY TO DONATE</string>
+    <string name="eligible_in">ELIGIBLE IN</string>
+    <string name="lives_saved">LIVES SAVED</string>
+
+    <!-- Toast Messages -->
+    <string name="login_success">Login successful! Welcome to LifeLine</string>
+    <string name="register_success">Account created successfully! Please login</string>
+    <string name="profile_updated">Profile updated successfully!</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="select_blood_group">Please select blood group</string>
+</resources>
